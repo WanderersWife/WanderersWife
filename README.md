@@ -29,9 +29,18 @@ ${\textsf{\color{#} The stuff tillcest and ivancest have been doing, below.}}$
 <p align="center">
   <img width="400" src="https://github.com/user-attachments/assets/c54b4060-fa5c-43ff-97bd-a4cc0ed84832">
 </p>
+
+
 <p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/a3cfcdc2-3118-4bf3-ae44-cd8234481e2d">
+  <img width="400" src="https://github.com/user-attachments/assets/29b20dc2-372c-45d6-a0c7-c955d75c129a">
 </p>
+<p align="center">
+${\textsf{\color{#} This atabook message has a Filippino ip, which theyre from according to their gh.}}$
+<p align="center">
+  <img width="400" src="https://github.com/user-attachments/assets/4ea50298-732f-4fb7-82cf-aacc0f54b6a1">
+</p>
+<p align="center">
+${\textsf{\color{#} The morse code translation}}$
 
 <p align="center">
 <img width="200" alt="image" src="https://github.com/WanderersWife/WanderersWife/blob/b16ef070b371a9a9821e3c86ad3bb3a4be0b8063/image%20(2).webp"/>
