@@ -55,7 +55,7 @@
 <details>
 <summary>  &nbsp;&nbsp;Friends I cherish close to me!</summary><br>
 ${\textsf{\color{#1F51FF} Irene, Chii, Mei, Kuro}}$
-${\textsf{\color{#1F51FF}Enid, Jay, Mikyii}}$
+${\textsf{\color{#1F51FF}Enid, Jay, Izu, Mikyii}}$
 ${\textsf{\color{#1F51FF}Venus, Vix, Crissy, Isaac/Crystal!}}$
 </details>
 
@@ -96,7 +96,7 @@ ${\textsf{\color{#0047AB} Wanderer yumes HEAVY dni.}}$
 ${\textsf{\color{#6495ED} Wanderer ships in general dni.}}$
 ${\textsf{\color{#0047AB} Basic dni, etc etc.}}$
 ${\textsf{\color{#6495ED} Ex friends dni. I don't want to int with you.}}$
-${\textsf{\color{#0047AB} TFC, Hellaverse, Roblox (unless friends), DDLC, alnst (unless friends, dni!)}}$
+${\textsf{\color{#0047AB} TFC, Hellaverse, Roblox (unless friends), DDLC, alnst, MHA}}$
 ${\textsf{\color{#6495ED} Anti Yumeshippers as a whole just dni.}}$
 </details>
 
@@ -105,7 +105,7 @@ ${\textsf{\color{#6495ED} Anti Yumeshippers as a whole just dni.}}$
 <summary>  &nbsp;&nbsp;Yumeships</summary><br>
 ${\textsf{\color{#0047AB} Voidsharing: Wanderer! }}$
 ${\textsf{\color{#6495ED} Sharing only with friends: Dessa DW!}}$
-${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot, Ranpo!}}$
+${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot, Ranpo, Hawks!}}$
 ${\textsf{\color{#6495ED} Nonsharing: SMC, Jiaoqiu, Luuk Herssen, Cyrene, Enjin, Rengoku!}}$
 ${\textsf{\color{#0047AB} Hypersharing: Remielle, Astro, Sprout, Aemeath, Eddie, Tenna, etc etc)}}$
 ${\textsf{\color{#6495ED} Familal yumes: Durin (voidsharing), Lauma, childe, nahida, nefer, Albedo, Ei, all sharing!}}$
