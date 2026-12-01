@@ -6,22 +6,22 @@
   <img width="700" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/tumblr_cfa579aa19b968befe92a4fdfe7dca35_d4f67e0d_1280.png">
 </p>
 
-${\textsf{\color{#1F51FF} Just a little callout towards two people who im sure ppl r aware cause issues.}}$
-${\textsf{\color{#1F51FF} Tillcest and Ivancest on gh, have been harassing me nonstop for months.}}$
-${\textsf{\color{#1F51FF} All because of my yumeship and its status. They target and mock me often.}}$
-${\textsf{\color{#1F51FF} I've never even met them before, until tillcest harassed me one day.}}$
-${\textsf{\color{#1F51FF} I've been getting constant messages and pictures from them.}}$
-${\textsf{\color{#1F51FF} And its aggrivating, tiring, I just want to exist peacefully without constant harassment.}}$
-${\textsf{\color{#1F51FF} They circle the area me and my friends sit at, and constantly mock us.}}$
-${\textsf{\color{#1F51FF} They've also once sat in our area, with a skin targetted towards me. }}$
+${\textsf{\color{#} Just a little callout towards two people who im sure ppl r aware cause issues.}}$
+${\textsf{\color{#} Tillcest and Ivancest on gh, have been harassing me nonstop for months.}}$
+${\textsf{\color{#} All because of my yumeship and its status. They target and mock me often.}}$
+${\textsf{\color{#} I've never even met them before, until tillcest harassed me one day.}}$
+${\textsf{\color{#} I've been getting constant messages and pictures from them.}}$
+${\textsf{\color{#} And its aggrivating, tiring, I just want to exist peacefully without constant harassment.}}$
+${\textsf{\color{#} They circle the area me and my friends sit at, and constantly mock us.}}$
+${\textsf{\color{#} They've also once sat in our area, with a skin targetted towards me. }}$
 <img width="551" height="183" alt="image" src="https://github.com/user-attachments/assets/2a2fb791-df63-4810-8c5c-ab80271eec65" />
-${\textsf{\color{#1F51FF} The stuff tillcest and ivancest have been doing, below.}}$
+${\textsf{\color{#} The stuff tillcest and ivancest have been doing, below.}}$
 <img width="990" height="665" alt="image" src="https://github.com/user-attachments/assets/c54b4060-fa5c-43ff-97bd-a4cc0ed84832" />
 <img width="301" height="147" alt="image" src="https://github.com/user-attachments/assets/6b473d89-6083-44cf-84eb-6233f8bbbba0" />
 <img width="290" height="145" alt="image" src="https://github.com/user-attachments/assets/08148c8a-aaa9-426b-98dc-704c0357062f" />
 <img width="299" height="136" alt="image" src="https://github.com/user-attachments/assets/144899b8-9071-479d-aed7-9603fcf7e4ff" />
 <img width="478" height="205" alt="image" src="https://github.com/user-attachments/assets/a3cfcdc2-3118-4bf3-ae44-cd8234481e2d" />
-${\textsf{\color{#1F51FF} This is both a callout and a warning to those who are friends with them, or know them.}}$
+${\textsf{\color{#} This is both a callout and a warning to those who are friends with them, or know them.}}$
 
 <p align="center">
   <img width="700" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/tumblr_cfa579aa19b968befe92a4fdfe7dca35_d4f67e0d_1280.png">
