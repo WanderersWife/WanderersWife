@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="550" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/861233a2804a4a717d76f6a85f734f00.jpg">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/861233a2804a4a717d76f6a85f734f00.jpg">
 </p>
 
 <p align="center">
