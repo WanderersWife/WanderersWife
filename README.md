@@ -12,7 +12,7 @@
 
 <p align="center"table>
   <tr>
-    <td><a href="https://decomytree.net/t/N35pYs"> SIGN MY TREE!!</a></td>
+    <td><a href="https://colormytree.me/2026/01M8RRNCVN53SSQ1ZNSS49B1C2"> SIGN MY TREE!!</a></td>
   </tr>
 </table>
 
