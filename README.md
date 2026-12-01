@@ -3,60 +3,6 @@
 </p>
 
 <p align="center">
-  <img width="700" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/tumblr_cfa579aa19b968befe92a4fdfe7dca35_d4f67e0d_1280.png">
-</p>
-
-<p align="center">
-${\textsf{\color{#} Just a little callout towards two people who im sure ppl r aware cause issues.}}$
-${\textsf{\color{#} Tillcest and Ivancest on gh, have been harassing me nonstop for months.}}$
-${\textsf{\color{#} All because of my yumeship and its status. They target and mock me often.}}$
-${\textsf{\color{#} I've never even met them before, until tillcest harassed me one day.}}$
-${\textsf{\color{#} I've been getting constant messages and pictures from them.}}$
-${\textsf{\color{#} And its aggrivating, tiring, I just want to exist peacefully without constant harassment.}}$
-${\textsf{\color{#} They circle the area me and my friends sit at, and constantly mock us.}}$
-${\textsf{\color{#} They've also once sat in our area, with a skin targetted towards me. }}$
-
-<p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/2a2fb791-df63-4810-8c5c-ab80271eec65">
-</p>
-
-<p align="center">
-${\textsf{\color{#} The stuff tillcest and ivancest have been doing, below.}}$
-
-<p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/330d7c02-da60-4510-8243-50a4ea3ed26e">
-</p>
-<p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/c54b4060-fa5c-43ff-97bd-a4cc0ed84832">
-</p>
-
-
-<p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/29b20dc2-372c-45d6-a0c7-c955d75c129a">
-</p>
-<p align="center">
-${\textsf{\color{#} This atabook message has a Filippino ip, which theyre from according to their gh.}}$
-<p align="center">
-  <img width="400" src="https://github.com/user-attachments/assets/4ea50298-732f-4fb7-82cf-aacc0f54b6a1">
-</p>
-<p align="center">
-${\textsf{\color{#} The morse code translation}}$
-
-<p align="center">
-<img width="200" alt="image" src="https://github.com/WanderersWife/WanderersWife/blob/b16ef070b371a9a9821e3c86ad3bb3a4be0b8063/image%20(2).webp"/>
-<img width="200" alt="image" src="https://github.com/WanderersWife/WanderersWife/blob/b16ef070b371a9a9821e3c86ad3bb3a4be0b8063/image%20(3).webp"/>
-<img width="200" alt="image" src="https://github.com/WanderersWife/WanderersWife/blob/b16ef070b371a9a9821e3c86ad3bb3a4be0b8063/image%20(1).webp"/>
-</p>
-
-<p align="center">
-${\textsf{\color{#} This is both a callout and a warning to those who are friends with them, or know them.}}$
-${\textsf{\color{#} Unaware if some of these are them, but I wouldn't put it past them.}}$
-
-<p align="center">
-  <img width="700" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/tumblr_cfa579aa19b968befe92a4fdfe7dca35_d4f67e0d_1280.png">
-</p>
-
-<p align="center">
   <img src="https://github.com/WanderersWife/WanderersWife/blob/557be516172cbd6b2b0a9c46d604d88c5ab9c87a/Screenshot%202026-10-25%20014544.png"/>
 </p>
 
