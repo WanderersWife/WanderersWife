@@ -107,7 +107,7 @@ ${\textsf{\color{#0047AB} Voidsharing: Wanderer! }}$
 ${\textsf{\color{#6495ED} Sharing only with friends: Dessa DW!}}$
 ${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot, Ranpo!}}$
 ${\textsf{\color{#6495ED} Nonsharing: SMC, Jiaoqiu, Luuk Herssen, Cyrene, Enjin, Rengoku!}}$
-${\textsf{\color{#0047AB} Hypersharing: Remielle, Astro, Sprout, Aemeath, all my other f/os lol!)}}$
+${\textsf{\color{#0047AB} Hypersharing: Remielle, Astro, Sprout, Aemeath, Eddie, Tenna, etc etc)}}$
 ${\textsf{\color{#6495ED} Familal yumes: Durin (voidsharing), Lauma, childe, nahida, nefer, Albedo, Ei, all sharing!}}$
 </details>
 
