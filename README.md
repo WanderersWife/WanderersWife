@@ -100,6 +100,17 @@ ${\textsf{\color{#0047AB} TFC, Hellaverse, Roblox (unless friends), DDLC, alnst 
 ${\textsf{\color{#6495ED} Anti Yumeshippers as a whole just dni.}}$
 </details>
 
+ <div align="center">
+<details>
+<summary>  &nbsp;&nbsp;Yumeships</summary><br>
+${\textsf{\color{#0047AB} Voidsharing: Wanderer! }}$
+${\textsf{\color{#6495ED} Sharing only with friends: Dessa DW!}}$
+${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot!}}$
+${\textsf{\color{#6495ED} Nonsharing: SMC, Jiaoqiu, Luuk Herssen, Cyrene, Enjin!}}$
+${\textsf{\color{#0047AB} Hypersharing: Remielle, Astro, Sprout, Aemeath, all my other f/os lol!)}}$
+${\textsf{\color{#6495ED} Familal yumes: Durin (voidsharing), Lauma, childe, nahida, nefer, Albedo, Ei, all sharing!}}$
+</details>
+
 <p align="center">
   <img width="700" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/tumblr_cfa579aa19b968befe92a4fdfe7dca35_d4f67e0d_1280.png">
 </p>
