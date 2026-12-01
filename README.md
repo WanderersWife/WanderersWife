@@ -41,6 +41,7 @@ ${\textsf{\color{#} The stuff tillcest and ivancest have been doing, below.}}$
 
 <p align="center">
 ${\textsf{\color{#} This is both a callout and a warning to those who are friends with them, or know them.}}$
+${\textsf{\color{#} Unaware if some of these are them, but I wouldn't put it past them.}}$
 
 <p align="center">
   <img width="700" src="https://github.com/WanderersWife/WanderersWife/blob/f1bc788d5e012753559046dd1885893b0ce10afe/tumblr_cfa579aa19b968befe92a4fdfe7dca35_d4f67e0d_1280.png">
