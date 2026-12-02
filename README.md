@@ -33,17 +33,6 @@
   </tr>
 </table>
 
-<div align="center">
-<details>
-<summary>  &nbsp;&nbsp;why do I yumeship!</summary><br>
-${\textsf{\color{#0047AB} I yumeship as a coping mechanism! Wanderer is very personal to me in that regard.}}$
-${\textsf{\color{#6495ED} It has saved my life, and the love feels very real to me!}}$
-${\textsf{\color{#0047AB} I find comfort in yumeshipping with Wanderer, he is my husband in my eyes!!}}$
-${\textsf{\color{#6495ED} I am voidsharing, which means I prefer to not acknowledge my doubles.}}$
-${\textsf{\color{#0047AB} I am a Riako, which means the love for Wanderer feels real.}}$
-${\textsf{\color{#6495ED} I am soulbonded, which means I am spiritually bonded to Wanderer!}}$
-</details>
-
 <p align="center">
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0000FF&width=435&lines=Sweet+tooth+for+you..;I'm+wide+awake..;The+sugar+went+straight+to+my+brain..;Feel+like+a+kid..+It's+cardiac..;A+safety+pin...;I+like+you...;Say+it+back+%3C3" /></a>
 </p>
@@ -121,6 +110,17 @@ ${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot, Ranpo, Hawks!}}$
 ${\textsf{\color{#6495ED} Nonsharing: SMC, Jiaoqiu, Cyrene, Rengoku!}}$
 ${\textsf{\color{#0047AB} Hypersharing: Remielle, Enjin, Astro, Sprout, Aemeath, Eddie, Tenna, etc etc)}}$
 ${\textsf{\color{#6495ED} Familal yumes: Durin (voidsharing), Lauma, childe, nahida, nefer, Albedo, Ei, all sharing!}}$
+</details>
+
+<div align="center">
+<details>
+<summary>  &nbsp;&nbsp;why do I yumeship!</summary><br>
+${\textsf{\color{#0047AB} I yumeship as a coping mechanism! Wanderer is very personal to me in that regard.}}$
+${\textsf{\color{#6495ED} It has saved my life, and the love feels very real to me!}}$
+${\textsf{\color{#0047AB} I find comfort in yumeshipping with Wanderer, he is my husband in my eyes!!}}$
+${\textsf{\color{#6495ED} I am voidsharing, which means I prefer to not acknowledge my doubles.}}$
+${\textsf{\color{#0047AB} I am a Riako, which means the love for Wanderer feels real.}}$
+${\textsf{\color{#6495ED} I am soulbonded, which means I am spiritually bonded to Wanderer!}}$
 </details>
 
 <p align="center">
