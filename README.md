@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github.com/WanderersWife/WanderersWife/blob/0996937e2b6537ba20c103303eb4311a482d71cf/image%20(4).webp"/>
+</p>
+
+<p align="center">
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FWanderersWife&label=Travelers&labelColor=%230000ff&countColor=%236495ed"/>
 </p>
 
