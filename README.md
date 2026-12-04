@@ -68,7 +68,7 @@ ${\textsf{\color{#1F51FF}Venus, Vix, Crissy, Isaac/Crystal!}}$
 <details>
 <summary>  &nbsp;&nbsp;About me!</summary><br>
 ${\textsf{\color{#0047AB} Call me Haru! I am 20 and she her hers!}}$
-${\textsf{\color{#6495ED} I'm aroace and pan! <33}}$
+${\textsf{\color{#6495ED} I'm ace and pan! <33}}$
 ${\textsf{\color{#0047AB} Mentally ill, currently saving for a therapist irl to get rediagnosed..}}$
 ${\textsf{\color{#6495ED} I'm a voidsharing Wanderer yumeshipper, Riako and soulbonded!}}$
 ${\textsf{\color{#0047AB} I have moodswings, I over think ALOT, and can easily become overwhelmed}}$
