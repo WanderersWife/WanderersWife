@@ -115,7 +115,7 @@ ${\textsf{\color{#6495ED} Anti Yumeshippers as a whole just dni.}}$
 <details>
 <summary>  &nbsp;&nbsp;Yumeships</summary><br>
 ${\textsf{\color{#0047AB} Voidsharing: Wanderer! }}$
-${\textsf{\color{#6495ED} Sharing only with friends: Luuk Herssen, Dessa DW!}}$
+${\textsf{\color{#6495ED} Sharing only with CLOSE friends: Luuk Herssen, Luka, Dessa DW!}}$
 ${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot, Ranpo, Hawks!}}$
 ${\textsf{\color{#6495ED} Nonsharing: SMC, Jiaoqiu, Cyrene, Rengoku!}}$
 ${\textsf{\color{#0047AB} Hypersharing: Remielle, Enjin, Astro, Sprout, Aemeath, Eddie, Tenna, etc etc)}}$
