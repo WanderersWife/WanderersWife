@@ -116,9 +116,9 @@ ${\textsf{\color{#6495ED} Anti Yumeshippers as a whole just dni.}}$
 <summary>  &nbsp;&nbsp;Yumeships</summary><br>
 ${\textsf{\color{#0047AB} Voidsharing: Wanderer! }}$
 ${\textsf{\color{#6495ED} Sharing only with CLOSE friends: Luuk Herssen, Luka, Dessa DW!}}$
-${\textsf{\color{#0047AB} Mirrorsharing: Tsaritsa, Pierrot, Ranpo, Hawks!}}$
-${\textsf{\color{#6495ED} Nonsharing: SMC, Jiaoqiu, Cyrene, Rengoku!}}$
-${\textsf{\color{#0047AB} Hypersharing: Remielle, Enjin, Astro, Sprout, Aemeath, Eddie, Tenna, etc etc)}}$
+${\textsf{\color{#0047AB} Mirrorsharing: Pierrot and Ranpo!}}$
+${\textsf{\color{#6495ED} HEAVY Nonsharing: Tsaritsa, SMC, Jiaoqiu, Cyrene, Rengoku!}}$
+${\textsf{\color{#0047AB} Hypersharing: Remielle, Enjin, Astro, Aemeath, Eddie)}}$
 ${\textsf{\color{#6495ED} Familal yumes: Durin (voidsharing), Lauma, childe, nahida, nefer, Albedo, Ei, all sharing!}}$
 </details>
 
