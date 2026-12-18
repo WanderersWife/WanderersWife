@@ -29,14 +29,6 @@
   </tr>
 </table>
 
-<p align="center"table>
-  <tr>
-    <td><a href="https://github.com/PuppetDove"> Yume github</a></td>
-    <td><a href="https://github.com/FoundFamily"> Family github</a></td>
-    <td><a href="https://github.com/MyFictkins"> Fictkins list</a></td>
-  </tr>
-</table>
-
 <p align="center">
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0000FF&width=435&lines=Sweet+tooth+for+you..;I'm+wide+awake..;The+sugar+went+straight+to+my+brain..;Feel+like+a+kid..+It's+cardiac..;A+safety+pin...;I+like+you...;Say+it+back+%3C3" /></a>
 </p>
