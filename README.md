@@ -52,7 +52,7 @@
 <details>
 <summary>  &nbsp;&nbsp;Friends I cherish close to me!</summary><br>
 ${\textsf{\color{#1F51FF} Irene, Chii, Mei, Kuro}}$
-${\textsf{\color{#1F51FF}Enid, Jay, Izu, Mikyii}}$
+${\textsf{\color{#1F51FF}Seiji, Jay, Izu, Mikyii}}$
 ${\textsf{\color{#1F51FF}Venus, Vix, Crissy, Isaac/Crystal!}}$
 </details>
 
