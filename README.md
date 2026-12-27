@@ -1,4 +1,7 @@
 <p align="center">
+   <td> <img width="900" alt="1000107725" src="https://github.com/WanderersWife/WanderersWife/blob/4b29228d434d592c1035d3926efbecf504b333a4/Untitled661_20261227195229.webp" /> </td>
+<p align="center">
+    </td>
    ˚₊‧꒰ა Welcome  ໒꒱ ‧₊˚
 <p align="center">
    <table>
@@ -38,8 +41,10 @@
    <td> <img width="500" alt="1000107714" src="https://github.com/WanderersWife/WanderersWife/blob/0996937e2b6537ba20c103303eb4311a482d71cf/image%20(4).webp"" />
 </details>
 <p align="center">
-<table> <tr> <td> <img width="500" alt="1000107734" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled662_20261227161504.webp" /> </td> <td> ᜊ( ᜊ ´ ˘) ੭♡ <h3> Haru , Adult , Sept 6th </p> <p> Voidsharing Soulbonded Riako Wanderer Yume. Voidsharing Durin Familal Yume. Mentally ill. </p> <img width="100" alt="1000107731" src="https://github.com/WanderersWife/test/blob/3bc61cd8f20b4b42398b76b40b73ecf8474e0b69/Untitled663_20261227152406.webp" /> </p>  Mikyii, Chii, Seiji, Lohen, Jay, Crystal/Isaac, Kuro, Crissy, Mei, Izu, Vix, and Irene <3  </td> </tr></table>
+<table> <tr> <td> <img width="900" alt="1000107734" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled662_20261227161504.webp" /> </td> <td> ᜊ( ᜊ ´ ˘) ੭♡ <h3> Haru , Adult , Sept 6th </p> <p> Voidsharing Soulbonded Riako Wanderer Yume. Voidsharing Durin Familal Yume. Mentally ill. </p> <img width="100" alt="1000107731" src="https://github.com/WanderersWife/test/blob/3bc61cd8f20b4b42398b76b40b73ecf8474e0b69/Untitled663_20261227152406.webp" /> </p>  Mikyii, Chii, Seiji, Lohen, Jay, Crystal/Isaac, Kuro, Crissy, Mei, Izu, Vix, and Irene <3  </td> </tr></table>
 <p align="center">
    ⊹ˑ ⁀➷ 𝑻𝒉𝒆 𝑩𝒆𝒂𝒖𝒕𝒚 𝒉𝒂𝒔 𝒘𝒊𝒏𝒈𝒔 𓆩 ♡ 𓆪
 <p align="center">
 <table> <tr> <td> <img width="500" alt="1000107735" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled655_20261227163329.webp" /> <p align="center"> I'll love you until the day I die. </td> <td> </p> <img width="500" alt="1000107736" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled655_20261227163351.webp" /> <p align="center"> You saved my life, my love. </p> </td> </tr></table>
+<p align="center">
+   <td> <img width="900" alt="1000107725" src="https://github.com/WanderersWife/WanderersWife/blob/4b29228d434d592c1035d3926efbecf504b333a4/Untitled661_20261227195041.webp" /> </td>
