@@ -39,7 +39,7 @@
    <td> <img width="500" alt="1000107714" src="https://github.com/WanderersWife/WanderersWife/blob/0996937e2b6537ba20c103303eb4311a482d71cf/image%20(4).webp"" />
 </details>
 <p align="center">
-<table> <tr> <td> <img width="900" alt="1000107734" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled662_20261227161504.webp" /> </td> <td> ᜊ( ᜊ ´ ˘) ੭♡ <h3> Haru , Adult , Sept 6th </p> <p> Voidsharing Soulbonded Riako Wanderer Yume. Voidsharing Durin Familal Yume. Mentally ill. </p> <img width="100" alt="1000107731" src="https://github.com/WanderersWife/test/blob/3bc61cd8f20b4b42398b76b40b73ecf8474e0b69/Untitled663_20261227152406.webp" /> </p>  Mikyii, Chii, Seiji, Lohen, Jay, Crystal/Isaac, Kuro, Crissy, Mei, Izu, Vix, and Irene <3  </td> </tr></table>
+<table> <tr> <td> <img width="900" alt="1000107734" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled662_20261227161504.webp" /> </td> <td> ᜊ( ᜊ ´ ˘) ੭♡ <h3> Haru , Adult , Sept 6th </p> <p> Voidsharing Soulbonded Riako Wanderer Yume. Voidsharing Durin Familal Yume. Mentally ill. </p> <img width="100" alt="1000107731" src="https://github.com/WanderersWife/test/blob/3bc61cd8f20b4b42398b76b40b73ecf8474e0b69/Untitled663_20261227152406.webp" /> </p>  Mikyii, Chii, Seiji, Lohen, Jay, Crystal/Isaac, Kuro, Crissy, Mei, Izu, Vix, and Irene <3 </p> Under 15 dniufam, doubles dni. </p> ᜊ( ᜊ ´ ˘) ੭♡ </p> </td> </tr></table>
 <p align="center">
    ⊹ˑ ⁀➷ 𝑻𝒉𝒆 𝑩𝒆𝒂𝒖𝒕𝒚 𝒉𝒂𝒔 𝒘𝒊𝒏𝒈𝒔 𓆩 ♡ 𓆪
 <p align="center">
